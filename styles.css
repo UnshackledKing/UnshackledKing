@@ -35,6 +35,28 @@ img {
   max-width: 100%;
 }
 
+
+/* Footer social/legal + legal pages */
+.site-footer.site-footer{flex-direction:column;justify-content:center;gap:18px;text-align:center;padding:42px 22px;}
+.footer-brand{display:flex;flex-direction:column;align-items:center;gap:10px;}
+.footer-brand img{width:150px;}
+.footer-brand p{margin:0;}
+.footer-social{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;}
+.social-link{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border:1px solid rgba(212,175,55,.45);border-radius:999px;color:var(--bone);font-weight:700;font-size:.92rem;}
+.social-link:hover{color:var(--gold-bright);border-color:var(--gold);}
+.social-link svg{width:20px;height:20px;flex:0 0 auto;fill:currentColor;}
+.footer-legal{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;}
+.footer-legal a{color:var(--soft-steel);font-weight:600;}
+.footer-legal a:hover{color:var(--gold-bright);}
+.footer-disclaimer{max-width:760px;margin:0 auto;color:var(--soft-steel);font-size:.9rem;}
+.footer-copyright{margin:0;color:var(--soft-steel);font-size:.92rem;}
+.legal-page{max-width:860px;margin:0 auto;padding:128px 22px 72px;}
+.legal-page h1{font-family:"Barlow Condensed",sans-serif;font-size:clamp(2.4rem,6vw,4rem);line-height:1;text-transform:uppercase;margin:.2em 0;}
+.legal-page h2{font-family:"Barlow Condensed",sans-serif;font-size:1.8rem;text-transform:uppercase;color:var(--gold-bright);margin:1.6em 0 .4em;}
+.legal-page p{color:var(--bone);}
+.legal-page a{color:var(--gold-bright);text-decoration:underline;}
+.legal-updated{color:var(--soft-steel);}
+
 a {
   color: inherit;
   text-decoration: none;
