@@ -36,6 +36,22 @@ img {
 }
 
 
+/* Email capture + founder */
+.capture-card{max-width:860px;margin:0 auto;padding:36px 28px;border:1px solid rgba(212,175,55,.5);border-radius:20px;background:rgba(17,17,17,.82);text-align:center;}
+.capture-card h2{margin:.2em 0;}
+.capture-form{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;margin-top:20px;}
+.capture-form label{width:100%;font-weight:700;color:var(--gold-bright);}
+.capture-form input[type="email"]{width:min(340px,100%);padding:14px 18px;border-radius:999px;border:1px solid rgba(212,175,55,.55);background:#0a0a0a;color:var(--bone);font:inherit;}
+.capture-form button{padding:14px 24px;border:0;border-radius:999px;background:linear-gradient(180deg,var(--gold-bright),var(--gold));color:#171106;font:inherit;font-weight:800;cursor:pointer;}
+.capture-form button:hover{filter:brightness(1.06);}
+.capture-note{color:var(--soft-steel);font-size:.9rem;}
+.footer-capture{max-width:680px;width:100%;}
+.footer-capture h2{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;font-size:1.9rem;margin:.2em 0;color:var(--bone);}
+.founder-inner{max-width:860px;margin:0 auto;}
+.founder-role{color:var(--gold-bright);font-weight:700;}
+.founder-sign{font-family:"Barlow Condensed",sans-serif;font-size:1.5rem;color:var(--gold-bright);}
+
+
 /* Footer social/legal + legal pages */
 .site-footer.site-footer{flex-direction:column;justify-content:center;gap:18px;text-align:center;padding:42px 22px;}
 .footer-brand{display:flex;flex-direction:column;align-items:center;gap:10px;}
